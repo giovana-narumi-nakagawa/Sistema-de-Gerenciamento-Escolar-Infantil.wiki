@@ -1,3 +1,5 @@
+# Projeto de Sistema de Gerenciamento Escolar Infantil
+
 Bem-vindo à Wiki do nosso projeto! Aqui você encontrará toda a documentação necessária para entender, configurar e utilizar o sistema de gerenciamento escolar infantil proposto em sala de aula.
 
 # Sobre o Projeto:
