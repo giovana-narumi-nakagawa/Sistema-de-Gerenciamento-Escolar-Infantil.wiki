@@ -2,19 +2,19 @@
 
 Bem-vindo à Wiki do nosso projeto! Aqui você encontrará toda a documentação necessária para entender, configurar e utilizar o sistema de gerenciamento escolar infantil proposto em sala de aula.
 
-# Sobre o Projeto:
+## Sobre o Projeto:
 
 Este projeto é um sistema backend para gerenciamento escolar infantil, que oferece uma API RESTful para o cadastro, consulta, atualização e exclusão de informações relacionadas a alunos, docentes, turmas e outras entidades da escola. Ele utiliza Node.js com Express para o desenvolvimento do servidor, Sequelize para interação com o banco de dados relacional, e Docker para conteinerização da aplicação e do banco de dados, facilitando a implantação e execução do sistema em diferentes ambientes.
 
-#  Tecnologias Envolvidas:
+## Tecnologias Envolvidas:
 
-##  Linguagens:
+### Linguagens:
 * JavaScript;
 * SQL (Structured Query Language);
 * Dockerfile DSL;
 *  Markdown.
 
-## Bibliotecas utilizadas:
+### Bibliotecas utilizadas:
 * Express.js;
 * Sequelize;
 * Dotenv.
