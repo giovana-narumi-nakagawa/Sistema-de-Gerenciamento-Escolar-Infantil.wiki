@@ -18,3 +18,6 @@ Este projeto é um sistema backend para gerenciamento escolar infantil, que ofer
 * Express.js;
 * Sequelize;
 * Dotenv.
+
+### Inicio Rápido: 
+
