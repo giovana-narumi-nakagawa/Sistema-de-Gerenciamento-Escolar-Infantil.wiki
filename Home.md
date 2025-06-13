@@ -19,5 +19,5 @@ Este projeto é um sistema backend para gerenciamento escolar infantil, que ofer
 * Sequelize;
 * Dotenv.
 
-### Inicio Rápido: 
+## Inicio Rápido: 
 
