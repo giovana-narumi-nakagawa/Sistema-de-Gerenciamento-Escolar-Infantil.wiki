@@ -10,4 +10,9 @@ Este projeto é uma aplicação simples que permite aos usuários organizar, aut
 *   JavaScript;
 * SQL (Structured Query Language);
 * Dockerfile DSL;
-# Markdown.
+*  Markdown.
+
+## Bibliotecas utilizadas:
+* Express.js;
+* Sequelize;
+* Dotenv.
