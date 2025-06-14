@@ -23,4 +23,4 @@ Este projeto é um sistema backend para gerenciamento escolar infantil, que ofer
 **Outros:** Dotenv, Nodemon, entre outras bibliotecas NPM
 
 ## Inicio Rápido: 
-
+[Como Contribuir](https://github.com/giovana-narumi-nakagawa/Sistema-de-Gerenciamento-Escolar-Infantil/wiki/Como-Contribuir)
