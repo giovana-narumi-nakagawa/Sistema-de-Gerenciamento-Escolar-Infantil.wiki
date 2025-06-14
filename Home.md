@@ -8,7 +8,7 @@ Este projeto é um sistema backend para gerenciamento escolar infantil, que ofer
 
 ## Tecnologias Envolvidas:
 
-**Linguagem: ** Node.js (JavaScript)
+**Linguagem:** Node.js (JavaScript)
 
 **Framework: **Express.js
 
