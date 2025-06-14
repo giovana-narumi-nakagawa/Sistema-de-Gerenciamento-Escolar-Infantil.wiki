@@ -1,17 +1,35 @@
+Como contribuir
 Fork este repositório para sua conta pessoal no GitHub.
 
 Clone o fork para sua máquina local:
 
+```sh
 git clone https://github.com/giovana-narumi-nakagawa/Sistema-de-Gerenciamento-Escolar-Infantil.git
+```
+
+```sh
 cd Sistema-de-Gerenciamento-Escolar-Infantil
+```
+
 Crie uma nova branch para a sua feature ou correção:
 
+```sh
 git checkout -b minha-feature
+```
+
 Faça as alterações desejadas, seguindo as diretrizes abaixo.
 Commit suas mudanças com mensagens claras e descritivas:
+
+```sh
 git commit -m "Descrição clara do que foi feito"
+```
+
 Envie as mudanças para o seu fork:
+
+```sh
 git push origin minha-feature
+```
+
 Abra um Pull Request neste repositório principal, detalhando as alterações feitas.
 
 Ambiente de Desenvolvimento Recomendo: Visual Studio Code (VS Code)
@@ -31,7 +49,7 @@ Explique o motivo da alteração no PR para facilitar a revisão.
 
 Evite alterações muito grandes ou múltiplas funcionalidades em um único PR.
 
-Responda aos comentários dos revisores de forma clara e respeit
+Responda aos comentários dos revisores de forma clara e respeito
 
 Testes
 Sempre que possível, escreva testes para as funcionalidades adicionadas ou corrigidas.
