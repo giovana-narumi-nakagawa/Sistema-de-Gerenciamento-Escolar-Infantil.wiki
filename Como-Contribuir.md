@@ -1,4 +1,3 @@
-## Contribuição:
 
 Como contribuir
 Fork este repositório para sua conta pessoal no GitHub.
