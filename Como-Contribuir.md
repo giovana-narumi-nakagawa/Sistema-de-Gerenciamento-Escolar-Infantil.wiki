@@ -1,5 +1,3 @@
-
-Como contribuir
 Fork este repositório para sua conta pessoal no GitHub.
 
 Clone o fork para sua máquina local:
