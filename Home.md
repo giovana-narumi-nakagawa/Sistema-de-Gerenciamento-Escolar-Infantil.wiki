@@ -23,8 +23,8 @@ Este projeto é um sistema backend para gerenciamento escolar infantil, que ofer
 **Outros:** Dotenv, Nodemon, entre outras bibliotecas NPM
 
 ## Inicio Rápido: 
-[Como Contribuir](https://github.com/giovana-narumi-nakagawa/Sistema-de-Gerenciamento-Escolar-Infantil/wiki/Como-Contribuir)
-[Como Usar o Sistema](https://github.com/giovana-narumi-nakagawa/Sistema-de-Gerenciamento-Escolar-Infantil/wiki/Como-Usar-o-Sistema)
-[Configurações do Ambiente](https://github.com/giovana-narumi-nakagawa/Sistema-de-Gerenciamento-Escolar-Infantil/wiki/Configuração-do-Ambiente)
-[Estrutura do projeto](https://github.com/giovana-narumi-nakagawa/Sistema-de-Gerenciamento-Escolar-Infantil/wiki/Estrutura-do-Projeto)
-[TESTE](https://github.com/giovana-narumi-nakagawa/Sistema-de-Gerenciamento-Escolar-Infantil/wiki/TESTE)
+* [Como Contribuir](https://github.com/giovana-narumi-nakagawa/Sistema-de-Gerenciamento-Escolar-Infantil/wiki/Como-Contribuir)
+* [Como Usar o Sistema](https://github.com/giovana-narumi-nakagawa/Sistema-de-Gerenciamento-Escolar-Infantil/wiki/Como-Usar-o-Sistema)
+* [Configurações do Ambiente](https://github.com/giovana-narumi-nakagawa/Sistema-de-Gerenciamento-Escolar-Infantil/wiki/Configuração-do-Ambiente)
+* [Estrutura do projeto](https://github.com/giovana-narumi-nakagawa/Sistema-de-Gerenciamento-Escolar-Infantil/wiki/Estrutura-do-Projeto)
+* [TESTE](https://github.com/giovana-narumi-nakagawa/Sistema-de-Gerenciamento-Escolar-Infantil/wiki/TESTE)
