@@ -8,16 +8,19 @@ Este projeto é um sistema backend para gerenciamento escolar infantil, que ofer
 
 ## Tecnologias Envolvidas:
 
-### Linguagens:
-* JavaScript;
-* SQL (Structured Query Language);
-* Dockerfile DSL;
-*  Markdown.
+### Linguagem: Node.js (JavaScript)
 
-### Bibliotecas utilizadas:
-* Express.js;
-* Sequelize;
-* Dotenv.
+### Framework: Express.js
+
+### Banco de Dados: PostgreSQL
+
+### ORM: Sequelize (ou outro, dependendo do que usaram)
+
+### Ambiente de Containerização: Docker e Docker Compose
+
+### Servidor Web: Nginx (proxy reverso)
+
+### Outros: Dotenv, Nodemon, entre outras bibliotecas NPM
 
 ## Inicio Rápido: 
 
