@@ -10,7 +10,7 @@ Este projeto é um sistema backend para gerenciamento escolar infantil, que ofer
 
 **Linguagem:** Node.js (JavaScript)
 
-**Framework: **Express.js
+**Framework:** Express.js
 
 **Banco de Dados:** PostgreSQL
 
